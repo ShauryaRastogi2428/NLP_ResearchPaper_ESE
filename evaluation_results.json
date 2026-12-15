@@ -1,0 +1,236 @@
+{
+  "selected_model": "CNN-BiLSTM + Attention",
+  "test_metrics": {
+    "Accuracy": 0.8402777777777778,
+    "Precision (ABUSE)": 0.905982905982906,
+    "Recall (ABUSE)": 0.8983050847457628,
+    "F1 (ABUSE)": 0.902127659574468,
+    "F1 (NON-AGGRESSIVE)": 0.5660377358490566,
+    "Macro-F1": 0.7340826977117623,
+    "ROC-AUC": 0.8235218383311603
+  },
+  "test_accuracy_95ci": [
+    0.8204538382822548,
+    0.858290976938473
+  ],
+  "target_accuracy": 0.85,
+  "target_reached": false,
+  "decision_threshold": 0.5,
+  "validation_threshold_macro_f1": 0.7434543918918919,
+  "validation_threshold_accuracy": 0.85,
+  "test_confusion_matrix [[TN, FP], [FN, TP]]": [
+    [
+      150,
+      110
+    ],
+    [
+      120,
+      1060
+    ]
+  ],
+  "ece_before_calibration": 0.06603176074969212,
+  "ece_after_calibration": 0.06603176074969212,
+  "validation_table": [
+    {
+      "Model": "HingRoBERTa fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8798611111111111,
+      "Precision (ABUSE)": 0.9178423236514522,
+      "Recall (ABUSE)": 0.9372881355932203,
+      "F1 (ABUSE)": 0.9274633123689727,
+      "F1 (NON-AGGRESSIVE)": 0.6505050505050505,
+      "Macro-F1": 0.7889841814370115,
+      "ROC-AUC": 0.8919393741851369
+    },
+    {
+      "Model": "HingBERT fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8715277777777778,
+      "Precision (ABUSE)": 0.9048006509357202,
+      "Recall (ABUSE)": 0.9423728813559322,
+      "F1 (ABUSE)": 0.9232046492320465,
+      "F1 (NON-AGGRESSIVE)": 0.6072186836518046,
+      "Macro-F1": 0.7652116664419255,
+      "ROC-AUC": 0.8754791395045631
+    },
+    {
+      "Model": "TF-IDF + LogReg",
+      "Type": "baseline (scikit-learn)",
+      "Accuracy": 0.8597222222222223,
+      "Precision (ABUSE)": 0.9116161616161617,
+      "Recall (ABUSE)": 0.9177966101694915,
+      "F1 (ABUSE)": 0.9146959459459459,
+      "F1 (NON-AGGRESSIVE)": 0.60546875,
+      "Macro-F1": 0.760082347972973,
+      "ROC-AUC": 0.8562190352020862
+    },
+    {
+      "Model": "TF-IDF + LinearSVC",
+      "Type": "baseline (scikit-learn)",
+      "Accuracy": 0.84375,
+      "Precision (ABUSE)": 0.9192273924495171,
+      "Recall (ABUSE)": 0.8872881355932203,
+      "F1 (ABUSE)": 0.9029754204398448,
+      "F1 (NON-AGGRESSIVE)": 0.5989304812834224,
+      "Macro-F1": 0.7509529508616336,
+      "ROC-AUC": 0.8552151238591916
+    },
+    {
+      "Model": "CNN-BiLSTM + Attention",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.85,
+      "Precision (ABUSE)": 0.9057239057239057,
+      "Recall (ABUSE)": 0.911864406779661,
+      "F1 (ABUSE)": 0.9087837837837838,
+      "F1 (NON-AGGRESSIVE)": 0.578125,
+      "Macro-F1": 0.7434543918918919,
+      "ROC-AUC": 0.8347816166883963
+    },
+    {
+      "Model": "Custom BiLSTM",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.8368055555555556,
+      "Precision (ABUSE)": 0.9000846740050804,
+      "Recall (ABUSE)": 0.9008474576271186,
+      "F1 (ABUSE)": 0.9004659042778483,
+      "F1 (NON-AGGRESSIVE)": 0.5472061657032755,
+      "Macro-F1": 0.7238360349905619,
+      "ROC-AUC": 0.8054302477183832
+    },
+    {
+      "Model": "Custom BiLSTM + Attention",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.83125,
+      "Precision (ABUSE)": 0.8960270498732037,
+      "Recall (ABUSE)": 0.8983050847457628,
+      "F1 (ABUSE)": 0.8971646212441812,
+      "F1 (NON-AGGRESSIVE)": 0.5299806576402321,
+      "Macro-F1": 0.7135726394422066,
+      "ROC-AUC": 0.7929595827900913
+    },
+    {
+      "Model": "XLM-RoBERTa fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8006944444444445,
+      "Precision (ABUSE)": 0.8755256518082423,
+      "Recall (ABUSE)": 0.8822033898305085,
+      "F1 (ABUSE)": 0.8788518362178134,
+      "F1 (NON-AGGRESSIVE)": 0.4383561643835616,
+      "Macro-F1": 0.6586040003006874,
+      "ROC-AUC": 0.7083507170795307
+    },
+    {
+      "Model": "MuRIL fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.81875,
+      "Precision (ABUSE)": 0.8467924528301887,
+      "Recall (ABUSE)": 0.9508474576271186,
+      "F1 (ABUSE)": 0.895808383233533,
+      "F1 (NON-AGGRESSIVE)": 0.304,
+      "Macro-F1": 0.5999041916167664,
+      "ROC-AUC": 0.6320860495436766
+    }
+  ],
+  "test_table": [
+    {
+      "Model": "HingRoBERTa fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8854166666666666,
+      "Precision (ABUSE)": 0.9183841714756801,
+      "Recall (ABUSE)": 0.9440677966101695,
+      "F1 (ABUSE)": 0.9310488926034267,
+      "F1 (NON-AGGRESSIVE)": 0.6611909650924025,
+      "Macro-F1": 0.7961199288479146,
+      "ROC-AUC": 0.8857073011734029
+    },
+    {
+      "Model": "HingBERT fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8819444444444444,
+      "Precision (ABUSE)": 0.9132569558101473,
+      "Recall (ABUSE)": 0.9457627118644067,
+      "F1 (ABUSE)": 0.929225645295587,
+      "F1 (NON-AGGRESSIVE)": 0.6443514644351465,
+      "Macro-F1": 0.7867885548653668,
+      "ROC-AUC": 0.8848011734028682
+    },
+    {
+      "Model": "TF-IDF + LogReg",
+      "Type": "baseline (scikit-learn)",
+      "Accuracy": 0.8486111111111111,
+      "Precision (ABUSE)": 0.9015025041736227,
+      "Recall (ABUSE)": 0.9152542372881356,
+      "F1 (ABUSE)": 0.9083263246425568,
+      "F1 (NON-AGGRESSIVE)": 0.5657370517928287,
+      "Macro-F1": 0.7370316882176928,
+      "ROC-AUC": 0.8554498044328552
+    },
+    {
+      "Model": "TF-IDF + LinearSVC",
+      "Type": "baseline (scikit-learn)",
+      "Accuracy": 0.84375,
+      "Precision (ABUSE)": 0.911993097497843,
+      "Recall (ABUSE)": 0.8957627118644068,
+      "F1 (ABUSE)": 0.903805044890979,
+      "F1 (NON-AGGRESSIVE)": 0.5841035120147874,
+      "Macro-F1": 0.7439542784528832,
+      "ROC-AUC": 0.8528911342894394
+    },
+    {
+      "Model": "CNN-BiLSTM + Attention",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.8402777777777778,
+      "Precision (ABUSE)": 0.905982905982906,
+      "Recall (ABUSE)": 0.8983050847457628,
+      "F1 (ABUSE)": 0.902127659574468,
+      "F1 (NON-AGGRESSIVE)": 0.5660377358490566,
+      "Macro-F1": 0.7340826977117623,
+      "ROC-AUC": 0.8235218383311603
+    },
+    {
+      "Model": "Custom BiLSTM",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.8375,
+      "Precision (ABUSE)": 0.9028960817717206,
+      "Recall (ABUSE)": 0.8983050847457628,
+      "F1 (ABUSE)": 0.9005947323704333,
+      "F1 (NON-AGGRESSIVE)": 0.5551330798479087,
+      "Macro-F1": 0.727863906109171,
+      "ROC-AUC": 0.8327379400260757
+    },
+    {
+      "Model": "Custom BiLSTM + Attention",
+      "Type": "OURS: trained from scratch",
+      "Accuracy": 0.8326388888888889,
+      "Precision (ABUSE)": 0.8968723584108199,
+      "Recall (ABUSE)": 0.8991525423728813,
+      "F1 (ABUSE)": 0.898011002962336,
+      "F1 (NON-AGGRESSIVE)": 0.5338491295938105,
+      "Macro-F1": 0.7159300662780732,
+      "ROC-AUC": 0.8019149282920469
+    },
+    {
+      "Model": "MuRIL fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8152777777777778,
+      "Precision (ABUSE)": 0.8420658682634731,
+      "Recall (ABUSE)": 0.9533898305084746,
+      "F1 (ABUSE)": 0.8942766295707473,
+      "F1 (NON-AGGRESSIVE)": 0.2692307692307692,
+      "Macro-F1": 0.5817536994007583,
+      "ROC-AUC": 0.6100814863102999
+    },
+    {
+      "Model": "XLM-RoBERTa fine-tuned",
+      "Type": "pretrained, fine-tuned (benchmark only)",
+      "Accuracy": 0.8083333333333333,
+      "Precision (ABUSE)": 0.8760399334442596,
+      "Recall (ABUSE)": 0.8923728813559322,
+      "F1 (ABUSE)": 0.8841309823677582,
+      "F1 (NON-AGGRESSIVE)": 0.4457831325301205,
+      "Macro-F1": 0.6649570574489394,
+      "ROC-AUC": 0.7165889830508475
+    }
+  ],
+  "note": "Test metrics were computed once after model selection on validation data. They do not guarantee real-world performance."
+}

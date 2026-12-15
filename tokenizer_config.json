@@ -1,0 +1,10 @@
+{
+  "normalizer_version": "1.0",
+  "lowercase": true,
+  "unicode": "NFKC",
+  "devanagari_transliteration": true,
+  "spelling_variants": 121,
+  "token_regex": "[a-z0-9]+|[!?]|[^\\x00-\\x7f\\s]",
+  "max_len": 96,
+  "max_chars": 16
+}

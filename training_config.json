@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-15T14:24:09",
+  "dataset_mode": "trac",
+  "dataset": "TRAC-1 Hindi-English aggression corpus",
+  "task_policy": "broad_targeted_abuse_proxy_from_TRAC_aggression",
+  "column_map": {
+    "text": null,
+    "label": null,
+    "lang": null,
+    "group": null,
+    "rationale": null
+  },
+  "seed": 42,
+  "max_len": 96,
+  "max_chars": 16,
+  "min_word_freq": 1,
+  "split": {
+    "train": 11516,
+    "val": 1440,
+    "test": 1440
+  },
+  "architecture": "cnn_bilstm_attn",
+  "hyper_parameters": {
+    "embed_dim": 100,
+    "hidden": 192,
+    "layers": 1,
+    "dropout": 0.3,
+    "use_char": false,
+    "char_dim": 24,
+    "char_filters": 96,
+    "conv_filters": 64,
+    "lr": 0.002,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "word_dropout": 0.2
+  },
+  "best_epoch": 4,
+  "loss": "BCEWithLogitsLoss(pos_weight)",
+  "optimizer": "AdamW",
+  "scheduler": "ReduceLROnPlateau(factor=0.5, patience=1)",
+  "early_stopping_patience": 5,
+  "hpo_trials_per_architecture": 6,
+  "temperature": 1.0,
+  "decision_threshold": 0.5,
+  "pretrained_weights": "none for deployed custom network; optional transformer benchmarks are pretrained"
+}

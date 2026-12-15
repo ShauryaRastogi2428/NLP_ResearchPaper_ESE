@@ -1,0 +1,16 @@
+{
+  "label_to_id": {
+    "NON-AGGRESSIVE": 0,
+    "ABUSIVE / AGGRESSIVE": 1
+  },
+  "id_to_label": {
+    "0": "NON-AGGRESSIVE",
+    "1": "ABUSIVE / AGGRESSIVE"
+  },
+  "source_label_mapping": {
+    "oag": 1,
+    "cag": 1,
+    "nag": 0
+  },
+  "mapping_source": "explicit LABEL_MAP from the configuration cell"
+}

@@ -1,0 +1,19 @@
+{
+  "arch": "cnn_bilstm_attn",
+  "model_params": {
+    "embed_dim": 100,
+    "hidden": 192,
+    "layers": 1,
+    "dropout": 0.3,
+    "use_char": false,
+    "char_dim": 24,
+    "char_filters": 96,
+    "conv_filters": 64
+  },
+  "max_len": 96,
+  "max_chars": 16,
+  "temperature": 1.0,
+  "threshold": 0.5,
+  "n_words": 32714,
+  "n_chars": 309
+}
